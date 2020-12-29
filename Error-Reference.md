@@ -1,6 +1,11 @@
 Error codes are hard-coded into the code because I am good coder.
 
-|Error|Description|Fix|
-|---|---|---|
-|   |   |   |
+|Errno|Description|End user fix|Admin Fix|
+|---|---|---|---|
+|1|No post(s) in post_list available.|The server couldn't load the requested post information. Check your internet connection and try again.|Ensure your web server is running properly and that you have content in your model database schema. Ensure that you have referred to your models correctly and try using the Django admin interface to diagnose the issue
 
+
+Still experiencing problems?
+- Email tysk@adrian.id.au if you're using TYSK PotatoBoard
+- For all other PotatoBoard instances, check with your admin
+- Open an issue on [GitHub](https://github.com/aidswidjaja/issues)
