@@ -2,7 +2,7 @@ Error codes are hard-coded into the code because I am good coder.
 
 |Errno|Description|End user fix|Admin Fix|
 |---|---|---|---|
-|<h2>1</h2>|No post(s) in post_list available.|The server couldn't load the requested post information. Check your internet connection and try again.|Ensure your web server is running properly and that you have content in your model database schema. Ensure that you have referred to your models correctly and try using the Django admin interface to diagnose the issue
+|<h2>1</h2>|No post(s) in post_list available.|The server couldn't load the requested post information. Check your internet connection and try again.|Ensure your web server is running properly and that you have content in your model database schema. Ensure that you have referred to your models correctly and try using the Django admin interface to diagnose the issue. And make sure you actually have content in the SQLite db lol.
 
 
 Still experiencing problems?
